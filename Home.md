@@ -1,10 +1,10 @@
-# Composite C1 CMS wiki
+# C1 CMS wiki
 
 Helpful links:
 
 * API documentation: http://api.composite.net/
-* Developer documentation: http://docs.composite.net/
-* User guide: http://users.composite.net/
+* Developer documentation: https://docs.c1.orckestra.com
+* User guide: https://users.c1.orckestra.com
 * Forum: https://compositec1.codeplex.com/discussions
 
 ## Reporting a bug?
@@ -26,4 +26,4 @@ If you are adding brand new features, we suggest you discuss your implementation
 Should you end up sending us an implementation which clashes with our ideas, we will probably not accept it. So please talk with us early on.
 
 ### Stay true to the product
-If you make UI, APIs and other touch points, make them in tune with the rest of Composite C1, and everyone is happy.
+If you make UI, APIs and other touch points, make them in tune with the rest of C1 CMS, and everyone is happy.
